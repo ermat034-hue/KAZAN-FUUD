@@ -1,0 +1,27 @@
+const CATS={pizza:{ru:'🍕 Пицца',en:'🍕 Pizza'},burger:{ru:'🍔 Бургеры',en:'🍔 Burgers'},food:{ru:'🍲 Горячее',en:'🍲 Hot dishes'},coffee:{ru:'☕ Кофе',en:'☕ Coffee'},cola:{ru:'🥤 Кола',en:'🥤 Cola'},pepsi:{ru:'🥤 Пепси',en:'🥤 Pepsi'}};
+const PRODUCTS=[];let _id=0;
+function P(cat,e,price,ru,en,dru,den,hit){PRODUCTS.push({id:++_id,cat,e,price,ru,en,dru,den,hit})}
+P('pizza','🍕',450,'Маргарита','Margherita','Томаты, моцарелла, базилик','Tomatoes, mozzarella, basil',1);
+P('pizza','🍕',520,'Пепперони','Pepperoni','Острая колбаска пепперони и сыр','Spicy pepperoni and cheese',1);
+P('pizza','🍕',580,'Четыре сыра','Four Cheese','Моцарелла, чеддер, пармезан, дор блю','Mozzarella, cheddar, parmesan, blue cheese');
+P('pizza','🍕',600,'Мясная','Meat Lovers','Говядина, курица, бекон, колбаса','Beef, chicken, bacon, sausage');
+P('burger','🍔',280,'Чизбургер','Cheeseburger','Сочная котлета, сыр, овощи, соус','Juicy patty, cheese, veggies, sauce',1);
+P('burger','🍔',250,'Гамбургер','Hamburger','Классика: котлета, салат, томат','Classic: patty, lettuce, tomato');
+P('burger','🍔',380,'Двойной бургер','Double Burger','Две котлеты, двойной сыр','Two patties, double cheese',1);
+P('burger','🍔',300,'Чикен бургер','Chicken Burger','Хрустящая курица, соус, салат','Crispy chicken, sauce, lettuce');
+P('food','🍚',320,'Плов','Plov','Узбекский плов с говядиной','Traditional plov with beef',1);
+P('food','🍜',290,'Лагман','Lagman','Домашняя лапша, мясо, овощи','Handmade noodles, meat, vegetables');
+P('food','🥟',90,'Самса','Samsa','Горячая самса с мясом','Hot baked samsa with meat');
+P('food','🥟',280,'Манты','Manty','Паровые манты с мясом, 5 шт.','Steamed dumplings, 5 pcs');
+P('food','🍢',350,'Шашлык','Shashlik','Сочный шашлык на мангале','Juicy grilled skewers');
+P('food','🍟',150,'Картофель фри','French Fries','Золотистый хрустящий картофель','Golden crispy fries');
+P('coffee','☕',120,'Эспрессо','Espresso','Крепкий классический кофе','Strong classic coffee');
+P('coffee','☕',180,'Капучино','Cappuccino','Эспрессо с нежной молочной пеной','Espresso with milk foam',1);
+P('coffee','☕',200,'Латте','Latte','Кофе с большим количеством молока','Coffee with steamed milk');
+P('coffee','☕',140,'Американо','Americano','Эспрессо с горячей водой','Espresso with hot water');
+P('cola','🥤',90,'Coca-Cola 0.5 л','Coca-Cola 0.5 L','Охлаждённая кола','Chilled cola');
+P('cola','🥤',140,'Coca-Cola 1 л','Coca-Cola 1 L','Большая бутылка колы','Large bottle of cola');
+P('cola','🥤',100,'Coca-Cola Zero','Coca-Cola Zero','Без сахара','Sugar free');
+P('pepsi','🥤',85,'Pepsi 0.5 л','Pepsi 0.5 L','Охлаждённая пепси','Chilled Pepsi');
+P('pepsi','🥤',130,'Pepsi 1 л','Pepsi 1 L','Большая бутылка пепси','Large bottle of Pepsi');
+P('pepsi','🥤',95,'Pepsi Max','Pepsi Max','Без сахара','Sugar free');

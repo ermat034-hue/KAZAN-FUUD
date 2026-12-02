@@ -1,0 +1,14 @@
+ <!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KAZAN FOOD — Контакты</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section><div class="wrap"><h2 data-i18n="contactT"></h2><div class="two"><div class="box"><p>📞 <b>+996 555 822 428</b></p><p>📍 <b data-i18n="addr"></b>: <span data-i18n="addrV"></span></p><p>🕘 <b data-i18n="hours"></b>: <span data-i18n="hoursV"></span></p><br><a class="btn" href="tel:+996555822428" data-i18n="call"></a> <a class="btn" style="background:#25d366" target="_blank" href="https://wa.me/996555822428" data-i18n="wa"></a></div>
+<form class="box" onsubmit="event.preventDefault();window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(this.n.value+' ('+this.p.value+'): '+this.m.value))"><input name="n" data-ph="name" required><input name="p" data-ph="phone" required><textarea name="m" rows="4" data-ph="msg" required></textarea><button class="btn" data-i18n="send"></button></form></div></div></section>
+<script src="products.js"></script><script src="cart.js"></script><script src="script.js"></script>
+</body>
+</html>
